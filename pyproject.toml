@@ -1,0 +1,17 @@
+[project]
+name = "lab05"
+version = "0.1.0"
+description = "Hello World cuántico con Qiskit e IBM Quantum: estado de Bell y estado GHZ en hardware real"
+readme = "README.md"
+authors = [
+    { name = "JamesCordova", email = "jcordovas@unsa.edu.pe" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "pylatexenc>=2.11",
+    "qiskit>=2.6.2",
+    "qiskit-aer>=0.18.4",
+    "qiskit-ibm-runtime>=0.52.1",
+]
